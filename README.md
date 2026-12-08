@@ -162,6 +162,7 @@ English | [简体中文](README-CN.md)
 |[sc-claude-code-files](https://github.com/https-deeplearning-ai/sc-claude-code-files) | ![GitHub Repo stars](https://badgen.net/github/stars/https-deeplearning-ai/sc-claude-code-files) | DeepLearning.AI Claude Code course files | Course materials|
 |[claude-code-mastering](https://github.com/revfactory/claude-code-mastering) | ![GitHub Repo stars](https://badgen.net/github/stars/revfactory/claude-code-mastering) | Mastering Claude Code techniques | Mastering guide|
 |[my-claude-code-setup](https://github.com/centminmod/my-claude-code-setup) | ![GitHub Repo stars](https://badgen.net/github/stars/centminmod/my-claude-code-setup) | Shared starter template configuration and CLAUDE.md memory bank system | Setup template|
+|[claude-code-workbuddy-2026-guide](https://github.com/little7-qaq/claude-code-workbuddy-2026-guide) | ![GitHub Repo stars](https://badgen.net/github/stars/little7-qaq/claude-code-workbuddy-2026-guide) | Bilingual (ZH/EN) CLAUDE.md templates, token-guard skill, and MCP troubleshooting checklist | Chinese/English templates & guide|
 |[claude-code-settings](https://github.com/feiskyer/claude-code-settings) | ![GitHub Repo stars](https://badgen.net/github/stars/feiskyer/claude-code-settings) | Claude Code settings, commands and agents for vibe coding | Settings collection|
 |[cc](https://github.com/kn1026/cc) | ![GitHub Repo stars](https://badgen.net/github/stars/kn1026/cc) | Claude code system prompt | System prompt|
 
