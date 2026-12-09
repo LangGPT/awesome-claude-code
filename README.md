@@ -142,7 +142,7 @@ English | [简体中文](README-CN.md)
 |[claude_code-gemini-mcp](https://github.com/RaiAnsar/claude_code-gemini-mcp) | ![GitHub Repo stars](https://badgen.net/github/stars/RaiAnsar/claude_code-gemini-mcp) | Simplified Gemini for Claude Code | Gemini integration|
 |[claude-gemini-mcp-slim](https://github.com/cmdaltctr/claude-gemini-mcp-slim) | ![GitHub Repo stars](https://badgen.net/github/stars/cmdaltctr/claude-gemini-mcp-slim) | Lightweight MCP integration bringing Gemini AI capabilities to Claude Code | Lightweight Gemini integration|
 |[mcp-gemini-assistant](https://github.com/peterkrueck/mcp-gemini-assistant) | ![GitHub Repo stars](https://badgen.net/github/stars/peterkrueck/mcp-gemini-assistant) | MCP Gemini coding assistant for Claude Code | Gemini coding assistant|
-|[social-media-skills](https://github.com/Virlo-AI/social-media-skills) | ![GitHub Repo stars](https://badgen.net/github/stars/Virlo-AI/social-media-skills) | 17 Agent Skills & Claude Code plugin for TikTok, Instagram Reels, and YouTube Shorts research (breakouts, hooks, sounds, scripts, Meta Ad Library) | Social media research plugin|
+|[OpenShortForm](https://github.com/Virlo-AI/openshortform) | ![GitHub Repo stars](https://badgen.net/github/stars/Virlo-AI/openshortform) | A free short-form video account audit (no API key) plus 17 Agent Skills & a Claude Code plugin for TikTok, Instagram Reels and YouTube Shorts research (breakouts, hooks, sounds, scripts, Meta Ad Library) | Short-form video intelligence plugin|
 
 ## Guides & Documentation
 
