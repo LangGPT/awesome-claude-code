@@ -142,6 +142,7 @@ English | [简体中文](README-CN.md)
 |[claude_code-gemini-mcp](https://github.com/RaiAnsar/claude_code-gemini-mcp) | ![GitHub Repo stars](https://badgen.net/github/stars/RaiAnsar/claude_code-gemini-mcp) | Simplified Gemini for Claude Code | Gemini integration|
 |[claude-gemini-mcp-slim](https://github.com/cmdaltctr/claude-gemini-mcp-slim) | ![GitHub Repo stars](https://badgen.net/github/stars/cmdaltctr/claude-gemini-mcp-slim) | Lightweight MCP integration bringing Gemini AI capabilities to Claude Code | Lightweight Gemini integration|
 |[mcp-gemini-assistant](https://github.com/peterkrueck/mcp-gemini-assistant) | ![GitHub Repo stars](https://badgen.net/github/stars/peterkrueck/mcp-gemini-assistant) | MCP Gemini coding assistant for Claude Code | Gemini coding assistant|
+|[mcpmails-mcp](https://github.com/FlicLabs/mcpmails-mcp) | ![GitHub Repo stars](https://badgen.net/github/stars/FlicLabs/mcpmails-mcp) | Remote Streamable HTTP MCP server (`https://mcpmails.com/mcp`) & 3 Agent Skills for real physical USPS mail (postcards, Certified Mail, letters, checks, EDDM) and custom-domain email | Physical USPS mail & email MCP/Skills|
 
 ## Guides & Documentation
 
