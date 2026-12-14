@@ -108,6 +108,7 @@ English | [简体中文](README-CN.md)
 |[claude-code-openai-wrapper](https://github.com/RichardAtCT/claude-code-openai-wrapper) | ![GitHub Repo stars](https://badgen.net/github/stars/RichardAtCT/claude-code-openai-wrapper) | OpenAI API-compatible wrapper for Claude Code | OpenAI compatible wrapper|
 |[anyclaude](https://github.com/coder/anyclaude) | ![GitHub Repo stars](https://badgen.net/github/stars/coder/anyclaude) | Claude Code with any LLM | Multi-model support|
 |[claude-code-open](https://github.com/Davincible/claude-code-open) | ![GitHub Repo stars](https://badgen.net/github/stars/Davincible/claude-code-open) | Claude Code with any LLM provider | Open LLM support|
+|[kfuse](https://github.com/sambaram/kfuse) | ![GitHub Repo stars](https://badgen.net/github/stars/sambaram/kfuse) | Local proxy enforcing USD spend caps, retry-loop breaking, tool-call firewalls, OS sandboxing (Landlock/Seatbelt), and secret redaction | Runtime security proxy|
 
 ## Framework Extensions
 
