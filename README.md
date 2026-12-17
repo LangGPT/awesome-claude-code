@@ -132,6 +132,7 @@ English | [简体中文](README-CN.md)
 
 |Name|Stars|Description|Notes|
 |-------|-------|-------|------|
+|[FairValid MCP](https://github.com/moonlitnayeem/fairvalid-ai) | ![GitHub Repo stars](https://badgen.net/github/stars/moonlitnayeem/fairvalid-ai) | Hosted email verification, job results and verified work-email discovery through MCP | Account required; 300 shared free credits monthly, optional paid credits |
 |[git-mcp](https://github.com/idosal/git-mcp) | ![GitHub Repo stars](https://badgen.net/github/stars/idosal/git-mcp) | Free open-source remote MCP server for any GitHub project | Git integration MCP|
 |[codemcp](https://github.com/ezyang/codemcp) | ![GitHub Repo stars](https://badgen.net/github/stars/ezyang/codemcp) | Coding assistant MCP for Claude Desktop | Coding assistant MCP|
 |[claude-code-mcp](https://github.com/steipete/claude-code-mcp) | ![GitHub Repo stars](https://badgen.net/github/stars/steipete/claude-code-mcp) | Claude Code as one-shot MCP server - agent in your agent | Nested agent MCP|
