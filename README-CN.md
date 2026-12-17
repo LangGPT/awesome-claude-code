@@ -130,6 +130,7 @@ Claude Code 是 Anthropic 推出的智能编程助手，它生活在你的终端
 
 |名称|Stars|简介|备注|
 |-------|-------|-------|------|
+|[FairValid MCP](https://github.com/moonlitnayeem/fairvalid-ai) | ![GitHub Repo stars](https://badgen.net/github/stars/moonlitnayeem/fairvalid-ai) | 通过托管 MCP 核验邮箱、获取任务结果并查找已验证的工作邮箱 | 需要账号；每月 300 个共享免费积分，可选购额外积分 |
 |[git-mcp](https://github.com/idosal/git-mcp) | ![GitHub Repo stars](https://badgen.net/github/stars/idosal/git-mcp) | 适用于任何 GitHub 项目的免费开源远程 MCP 服务器 | Git 集成 MCP|
 |[codemcp](https://github.com/ezyang/codemcp) | ![GitHub Repo stars](https://badgen.net/github/stars/ezyang/codemcp) | Claude Desktop 的编程助手 MCP | 编程助手 MCP|
 |[claude-code-mcp](https://github.com/steipete/claude-code-mcp) | ![GitHub Repo stars](https://badgen.net/github/stars/steipete/claude-code-mcp) | Claude Code 作为一次性 MCP 服务器 - 代理中的代理 | 嵌套代理 MCP|
