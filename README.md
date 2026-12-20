@@ -164,6 +164,7 @@ English | [简体中文](README-CN.md)
 |[my-claude-code-setup](https://github.com/centminmod/my-claude-code-setup) | ![GitHub Repo stars](https://badgen.net/github/stars/centminmod/my-claude-code-setup) | Shared starter template configuration and CLAUDE.md memory bank system | Setup template|
 |[claude-code-settings](https://github.com/feiskyer/claude-code-settings) | ![GitHub Repo stars](https://badgen.net/github/stars/feiskyer/claude-code-settings) | Claude Code settings, commands and agents for vibe coding | Settings collection|
 |[cc](https://github.com/kn1026/cc) | ![GitHub Repo stars](https://badgen.net/github/stars/kn1026/cc) | Claude code system prompt | System prompt|
+|[Understanding Rattle](https://github.com/Devanshupardeshi/understanding-rattle) | ![GitHub Repo stars](https://badgen.net/github/stars/Devanshupardeshi/understanding-rattle) | The build-rattle skill and 11 chapters help AI agents build complete Rattle applications from a user brief. | Claude Code skill and guide |
 
 ## Additional Tools & Utilities
 
