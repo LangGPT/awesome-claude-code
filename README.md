@@ -108,6 +108,7 @@ English | [简体中文](README-CN.md)
 |[claude-code-openai-wrapper](https://github.com/RichardAtCT/claude-code-openai-wrapper) | ![GitHub Repo stars](https://badgen.net/github/stars/RichardAtCT/claude-code-openai-wrapper) | OpenAI API-compatible wrapper for Claude Code | OpenAI compatible wrapper|
 |[anyclaude](https://github.com/coder/anyclaude) | ![GitHub Repo stars](https://badgen.net/github/stars/coder/anyclaude) | Claude Code with any LLM | Multi-model support|
 |[claude-code-open](https://github.com/Davincible/claude-code-open) | ![GitHub Repo stars](https://badgen.net/github/stars/Davincible/claude-code-open) | Claude Code with any LLM provider | Open LLM support|
+|[ai-panel](https://github.com/ai-dashboad/ai-panel) | ![GitHub Repo stars](https://badgen.net/github/stars/ai-dashboad/ai-panel) | MIT-licensed self-hosted AI API gateway in Go (Kratos) with a React console; OpenAI- and Anthropic-compatible endpoint for Claude Code, with key-pool failover, rate limits, and prepaid usage billing | Self-hosted gateway|
 
 ## Framework Extensions
 
