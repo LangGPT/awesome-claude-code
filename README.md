@@ -54,7 +54,7 @@ English | [简体中文](README-CN.md)
 |[claude-code-chat](https://github.com/andrepimenta/claude-code-chat) | ![GitHub Repo stars](https://badgen.net/github/stars/andrepimenta/claude-code-chat) | Beautiful Claude Code Chat Interface for VS Code | VS Code chat interface|
 |[Claude-Code-Web-GUI](https://github.com/binggg/Claude-Code-Web-GUI) | ![GitHub Repo stars](https://badgen.net/github/stars/binggg/Claude-Code-Web-GUI) | Browse and view Claude Code session history in browser | Session history viewer|
 |[opcode](https://github.com/winfunc/opcode) | ![GitHub Repo stars](https://badgen.net/github/stars/winfunc/opcode) | Powerful GUI app and Toolkit for Claude Code with custom agents and interactive sessions | Advanced GUI toolkit|
-|[Yunqi Cloud Desktop](https://m.mingfeng-mall.xyz/rd.html) | - | Browser-based isolated Linux desktop (XFCE) with Claude Code, VS Code, Git, Python and Node.js preinstalled; sessions and ~/.claude memory persist after closing the tab. Bring your own Claude account; available only in Anthropic-supported countries/regions（Claude 账号需自备，限 Anthropic 支持的国家/地区使用） | Commercial hosted service, free trial, Chinese UI|
+|[Yunqi Cloud Desktop](https://m.mingfeng-mall.xyz/rd.html) | - | Dedicated Windows 11 cloud PC rented by the hour (1 hour minimum), connected via NetEase UU Remote, with Claude Code, Codex CLI, Cursor, VS Code, Git, Python and Node.js preinstalled; one user per machine, reset after each rental. Bring your own Claude account; available only in Anthropic-supported countries/regions（Claude 账号需自备，限 Anthropic 支持的国家/地区使用） | Commercial hosted service, hourly pricing, Chinese UI|
 
 ## IDE & Editor Extensions
 
