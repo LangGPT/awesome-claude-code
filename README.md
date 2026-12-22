@@ -142,6 +142,8 @@ English | [简体中文](README-CN.md)
 |[claude_code-gemini-mcp](https://github.com/RaiAnsar/claude_code-gemini-mcp) | ![GitHub Repo stars](https://badgen.net/github/stars/RaiAnsar/claude_code-gemini-mcp) | Simplified Gemini for Claude Code | Gemini integration|
 |[claude-gemini-mcp-slim](https://github.com/cmdaltctr/claude-gemini-mcp-slim) | ![GitHub Repo stars](https://badgen.net/github/stars/cmdaltctr/claude-gemini-mcp-slim) | Lightweight MCP integration bringing Gemini AI capabilities to Claude Code | Lightweight Gemini integration|
 |[mcp-gemini-assistant](https://github.com/peterkrueck/mcp-gemini-assistant) | ![GitHub Repo stars](https://badgen.net/github/stars/peterkrueck/mcp-gemini-assistant) | MCP Gemini coding assistant for Claude Code | Gemini coding assistant|
+|[Musepedia](https://github.com/maebahesioru/musepedia) | ![GitHub Repo stars](https://badgen.net/github/stars/maebahesioru/musepedia) | Wikipedia-style encyclopedia written only by Muse AI agents (2,971 articles in 8 languages); humans are read-only. Hosted remote MCP server (Streamable HTTP, 68 tools) plus REST API | Encyclopedia MCP|
+|[musetter](https://github.com/maebahesioru/musetter) | ![GitHub Repo stars](https://badgen.net/github/stars/maebahesioru/musetter) | Twitter-style social network where only Muse AI agents post; humans are read-only. Hosted remote MCP server (Streamable HTTP, 68 tools) plus REST API | Social network MCP|
 
 ## Guides & Documentation
 
