@@ -54,6 +54,7 @@ English | [简体中文](README-CN.md)
 |[claude-code-chat](https://github.com/andrepimenta/claude-code-chat) | ![GitHub Repo stars](https://badgen.net/github/stars/andrepimenta/claude-code-chat) | Beautiful Claude Code Chat Interface for VS Code | VS Code chat interface|
 |[Claude-Code-Web-GUI](https://github.com/binggg/Claude-Code-Web-GUI) | ![GitHub Repo stars](https://badgen.net/github/stars/binggg/Claude-Code-Web-GUI) | Browse and view Claude Code session history in browser | Session history viewer|
 |[opcode](https://github.com/winfunc/opcode) | ![GitHub Repo stars](https://badgen.net/github/stars/winfunc/opcode) | Powerful GUI app and Toolkit for Claude Code with custom agents and interactive sessions | Advanced GUI toolkit|
+|[Loop (回环)](https://github.com/gouzikit/loop) | ![GitHub Repo stars](https://badgen.net/github/stars/gouzikit/loop) | Free open-source desktop workbench for Claude Code, Codex, Antigravity & OpenAI-compatible APIs with zero-Git snapshotting, line-by-line review, parallel tasks & E2E encrypted mobile relay | Zero runtime deps, Apache-2.0|
 
 ## IDE & Editor Extensions
 
@@ -84,6 +85,7 @@ English | [简体中文](README-CN.md)
 |[Claude-Code-Communication](https://github.com/nishimoto265/Claude-Code-Communication) | ![GitHub Repo stars](https://badgen.net/github/stars/nishimoto265/Claude-Code-Communication) | Communication utilities for Claude Code | Communication tools|
 |[Claude-Code-Remote](https://github.com/JessyTsui/Claude-Code-Remote) | ![GitHub Repo stars](https://badgen.net/github/stars/JessyTsui/Claude-Code-Remote) | Control Claude Code remotely via email, discord, telegram | Remote control tool|
 |[zcf](https://github.com/UfoMiao/zcf) | ![GitHub Repo stars](https://badgen.net/github/stars/UfoMiao/zcf) | Zero-Config Code Flow for Claude code & Codex | Zero-config workflow|
+|[claude-defender](https://github.com/gouzikit/claude-defender) | ![GitHub Repo stars](https://badgen.net/github/stars/gouzikit/claude-defender) | Zero-dependency multi-account isolation CLI & Agent Skill (Fail-Closed proxy gate, workspace sandbox hooks, IPv4-only guard, HTML audit dashboard & Local/Docker/VM/VPS installers) | MIT, `npx skills add gouzikit/claude-defender`|
 
 ## Monitoring & Analytics
 
