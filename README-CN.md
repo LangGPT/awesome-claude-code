@@ -106,6 +106,7 @@ Claude Code 是 Anthropic 推出的智能编程助手，它生活在你的终端
 |[claude-code-openai-wrapper](https://github.com/RichardAtCT/claude-code-openai-wrapper) | ![GitHub Repo stars](https://badgen.net/github/stars/RichardAtCT/claude-code-openai-wrapper) | Claude Code 的 OpenAI API 兼容包装器 | OpenAI 兼容包装器|
 |[anyclaude](https://github.com/coder/anyclaude) | ![GitHub Repo stars](https://badgen.net/github/stars/coder/anyclaude) | 使用任何 LLM 的 Claude Code | 多模型支持|
 |[claude-code-open](https://github.com/Davincible/claude-code-open) | ![GitHub Repo stars](https://badgen.net/github/stars/Davincible/claude-code-open) | 使用任何 LLM 提供商的 Claude Code | 开放 LLM 支持|
+|[Tokens On Me](https://tokens-on.me/) | — | 托管服务：组织者使用自己的提供商 API 密钥，为工作坊、课程或黑客松的每位参与者提供独立的 Claude Code 访问令牌、预算和截止日期 | 带预算的共享访问|
 
 ## 框架扩展
 
