@@ -82,6 +82,7 @@ Claude Code 是 Anthropic 推出的智能编程助手，它生活在你的终端
 |[Claude-Code-Communication](https://github.com/nishimoto265/Claude-Code-Communication) | ![GitHub Repo stars](https://badgen.net/github/stars/nishimoto265/Claude-Code-Communication) | Claude Code 通信工具 | 通信工具|
 |[Claude-Code-Remote](https://github.com/JessyTsui/Claude-Code-Remote) | ![GitHub Repo stars](https://badgen.net/github/stars/JessyTsui/Claude-Code-Remote) | 通过电子邮件、discord、telegram 远程控制 Claude Code | 远程控制工具|
 |[zcf](https://github.com/UfoMiao/zcf) | ![GitHub Repo stars](https://badgen.net/github/stars/UfoMiao/zcf) | Claude code 和 Codex 的零配置代码流 | 零配置工作流|
+|[claude-env-shield](https://github.com/imueyimeniimueyimeni305/claude-env-shield) | ![GitHub Repo stars](https://badgen.net/github/stars/imueyimeniimueyimeni305/claude-env-shield) | 跨平台 Claude / Claude Code 本地环境只读体检（0-100 评分）、目录权限隔离、多账号浏览器隔离与防火墙防漏 CLI 及本地 Web 面板 | MIT 开源、零遥测 |
 
 ## 监控与分析
 
