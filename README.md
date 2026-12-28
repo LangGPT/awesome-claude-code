@@ -84,6 +84,7 @@ English | [简体中文](README-CN.md)
 |[Claude-Code-Communication](https://github.com/nishimoto265/Claude-Code-Communication) | ![GitHub Repo stars](https://badgen.net/github/stars/nishimoto265/Claude-Code-Communication) | Communication utilities for Claude Code | Communication tools|
 |[Claude-Code-Remote](https://github.com/JessyTsui/Claude-Code-Remote) | ![GitHub Repo stars](https://badgen.net/github/stars/JessyTsui/Claude-Code-Remote) | Control Claude Code remotely via email, discord, telegram | Remote control tool|
 |[zcf](https://github.com/UfoMiao/zcf) | ![GitHub Repo stars](https://badgen.net/github/stars/UfoMiao/zcf) | Zero-Config Code Flow for Claude code & Codex | Zero-config workflow|
+|[claude-env-shield](https://github.com/imueyimeniimueyimeni305/claude-env-shield) | ![GitHub Repo stars](https://badgen.net/github/stars/imueyimeniimueyimeni305/claude-env-shield) | Cross-platform Python CLI & local web dashboard (`ces`) for Claude Code local environment hygiene, read-only 0-100 audits, `permissions.deny` isolation, isolated browser profiles, and OS firewall kill-switches | MIT, zero telemetry |
 
 ## Monitoring & Analytics
 
