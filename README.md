@@ -95,6 +95,7 @@ English | [简体中文](README-CN.md)
 |[claude-code-costs](https://github.com/philipp-spiess/claude-code-costs) | ![GitHub Repo stars](https://badgen.net/github/stars/philipp-spiess/claude-code-costs) | Cost tracking for Claude Code usage | Cost tracking tool|
 |[cctrace](https://github.com/jimmc414/cctrace) | ![GitHub Repo stars](https://badgen.net/github/stars/jimmc414/cctrace) | Export Claude Code chat sessions into markdown and XML | Session export tool|
 |[claude-code-otel](https://github.com/ColeMurray/claude-code-otel) | ![GitHub Repo stars](https://badgen.net/github/stars/ColeMurray/claude-code-otel) | Comprehensive observability solution for monitoring Claude Code usage, performance, and costs | Observability solution|
+|[lidnight-claude-plugin](https://github.com/whereisdw/lidnight-claude-plugin) | ![GitHub Repo stars](https://badgen.net/github/stars/whereisdw/lidnight-claude-plugin) | Companion Claude Code plugin for Lidnight that keeps Apple Silicon MacBooks awake with the lid closed during long runs and monitors usage limits | macOS keep-awake & monitoring|
 
 ## Proxy & API Tools
 
