@@ -132,6 +132,7 @@ English | [简体中文](README-CN.md)
 
 |Name|Stars|Description|Notes|
 |-------|-------|-------|------|
+|[scout-mcp](https://github.com/anzy-renlab-ai/scout-mcp) | ![GitHub Repo stars](https://badgen.net/github/stars/anzy-renlab-ai/scout-mcp) | Adversarial US buyer research & pre-deploy pricing/diff audit MCP server for Claude Code (zero-key sandbox) | Remote MCP server|
 |[git-mcp](https://github.com/idosal/git-mcp) | ![GitHub Repo stars](https://badgen.net/github/stars/idosal/git-mcp) | Free open-source remote MCP server for any GitHub project | Git integration MCP|
 |[codemcp](https://github.com/ezyang/codemcp) | ![GitHub Repo stars](https://badgen.net/github/stars/ezyang/codemcp) | Coding assistant MCP for Claude Desktop | Coding assistant MCP|
 |[claude-code-mcp](https://github.com/steipete/claude-code-mcp) | ![GitHub Repo stars](https://badgen.net/github/stars/steipete/claude-code-mcp) | Claude Code as one-shot MCP server - agent in your agent | Nested agent MCP|
